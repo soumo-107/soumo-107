@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./demo.svg" alt="Soumojit Das GitHub Profile" />
+  <img src="./demo2.svg" alt="Soumojit Das GitHub Profile" />
 </p>
