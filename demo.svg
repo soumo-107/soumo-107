@@ -47,7 +47,6 @@ tspan {
 
 <rect width="985px" height="530px" fill="#161b22" rx="15"/>
 
-<!-- ASCII ART -->
 <text x="15" y="30" class="ascii">
 <tspan x="15" y="30">0OOOOO00OOOo'   .               .lkkxxkxxxxxd</tspan>
 <tspan x="15" y="50">0OOOOO0OOOo.    ...',,;:;,''.   .oOOkkkkkxxxx</tspan>
@@ -79,12 +78,11 @@ tspan {
 
 <text x="390" y="30" fill="#c9d1d9">
 
-<tspan x="390" y="30">soumojit-D48@github</tspan> -———————————————————————————————————————————-—-
+<tspan x="390" y="30">soumojit-D48@github</tspan> -———————————————————————————————————————————-—- 
 
 
-<!-- PROFILE INFO -->
 <tspan x="390" y="50" class="cc">. </tspan>
-<tspan class="key">ROLE</tspan>:<tspan class="cc"> ........................ </tspan>
+<tspan class="key">ROLE</tspan>:<tspan class="cc"> ...................... </tspan>
 <tspan class="value">Full-Stack &amp; AI Developer</tspan>
 
 <tspan x="390" y="70" class="cc">. </tspan>
@@ -92,7 +90,7 @@ tspan {
 <tspan class="value">Windows, WSL</tspan>
 
 <tspan x="390" y="90" class="cc">. </tspan>
-<tspan class="key">Learning</tspan>:<tspan class="cc"> ............................. </tspan>
+<tspan class="key">Learning</tspan>:<tspan class="cc"> ................ </tspan>
 <tspan class="value">AI Agents, System Design</tspan>
 
 <tspan x="390" y="110" class="cc">. </tspan>
@@ -102,7 +100,6 @@ tspan {
 <tspan x="390" y="130" class="cc">. </tspan>
 <tspan class="key">IDE</tspan>:<tspan class="cc"> ..................... </tspan>
 <tspan class="value">VSCode, Antigravity, Cursor</tspan>
-
 
 <tspan x="390" y="150" class="cc">. </tspan>
 
@@ -115,48 +112,57 @@ tspan {
 <tspan class="value">HTML, CSS, JSON, YAML</tspan>
 
 <tspan x="390" y="210" class="cc">. </tspan>
-<tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> ......................... </tspan>
+<tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> .............. </tspan>
 <tspan class="value">English, Hindi, Bengali</tspan>
 
 
-<tspan x="390" y="230">- Tech Stack</tspan> -———————————————————————————————————————————-—-
+<tspan x="390" y="230" class="cc">. </tspan>
 
-<tspan x="390" y="250" class="cc">. </tspan>
+<tspan x="390" y="250">- Tech Stack</tspan> -———————————————————————————————————————————-—-
+
+<tspan x="390" y="270" class="cc">. </tspan>
 <tspan class="key">Stack</tspan>.<tspan class="key">Frontend</tspan>:<tspan class="cc"> ............. </tspan>
 <tspan class="value">Next.js, React</tspan>
 
-<tspan x="390" y="270" class="cc">. </tspan>
+<tspan x="390" y="290" class="cc">. </tspan>
 <tspan class="key">Stack</tspan>.<tspan class="key">Backend</tspan>:<tspan class="cc"> .............. </tspan>
 <tspan class="value">Node.js, FastAPI</tspan>
 
-<tspan x="390" y="290" class="cc">. </tspan>
+<tspan x="390" y="310" class="cc">. </tspan>
 <tspan class="key">Stack</tspan>.<tspan class="key">Database</tspan>:<tspan class="cc"> ............. </tspan>
 <tspan class="value">PostgreSQL, MongoDB</tspan>
 
-<tspan x="390" y="310" class="cc">. </tspan>
+<tspan x="390" y="330" class="cc">. </tspan>
 <tspan class="key">Stack</tspan>.<tspan class="key">DevOps</tspan>:<tspan class="cc"> ............... </tspan>
 <tspan class="value">Git, Docker, CI/CD, K8s</tspan>
 
-<tspan x="390" y="330" class="cc">. </tspan>
+<tspan x="390" y="350" class="cc">. </tspan>
 <tspan class="key">Stack</tspan>.<tspan class="key">API</tspan>:<tspan class="cc"> .................. </tspan>
 <tspan class="value">REST, GraphQL, tRPC</tspan>
 
+<tspan x="390" y="370" class="cc">. </tspan>
+<tspan class="key">Stack</tspan>.<tspan class="key">AI</tspan>:<tspan class="cc"> .............. </tspan>
+<tspan class="value">LangGraph, RAG, MCP, AI Agents</tspan>
 
-<tspan x="390" y="370">- Contact</tspan> -——————————————————————————————————————————————-—-
+
 
 <tspan x="390" y="390" class="cc">. </tspan>
-<tspan class="key">Email</tspan>.<tspan class="key">Personal</tspan>:<tspan class="cc"> ............. </tspan>
+
+<tspan x="390" y="410">- Contact</tspan> -——————————————————————————————————————————————-—-
+
+<tspan x="390" y="430" class="cc">. </tspan>
+<tspan class="key">Email</tspan>:<tspan class="cc"> ....................... </tspan>
 <tspan class="value">soumojitdas107@gmail.com</tspan>
 
-<tspan x="390" y="410" class="cc">. </tspan>
+<tspan x="390" y="450" class="cc">. </tspan>
 <tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ....................... </tspan>
 <tspan class="value">soumojit-das107</tspan>
 
-<tspan x="390" y="430" class="cc">. </tspan>
+<tspan x="390" y="470" class="cc">. </tspan>
 <tspan class="key">Discord</tspan>:<tspan class="cc"> ........................ </tspan>
 <tspan class="value">soumojit010</tspan>
 
-<tspan x="390" y="450" class="cc">. </tspan>
+<tspan x="390" y="490" class="cc">. </tspan>
 <tspan class="key">X</tspan>:<tspan class="cc"> .............................. </tspan>
 <tspan class="value">Soumojit_Das107</tspan>
 
