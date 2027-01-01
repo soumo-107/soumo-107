@@ -1,13 +1,7 @@
-<a href="https://github.com/soumojit-D48">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="./demo.svg"
-    />
-    <img
-      src="./demo.svg"
-      alt="Soumojit Das GitHub Profile"
-      width="100%"
-    />
-  </picture>
+<a href="https://github.com/soumo-107">
+  <img
+    src="./demo.svg"
+    alt="GitHub Profile"
+    width="100%"
+  />
 </a>
